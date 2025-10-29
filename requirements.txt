@@ -1,0 +1,10 @@
+# 📦 Requirements для Yamato Bot
+
+aiogram==3.3.0
+python-dotenv==1.0.0
+
+# Для продакшену додай:
+# psycopg2-binary  # PostgreSQL
+# celery  # Відкладені задачі
+# redis  # Для Celery
+# sqlalchemy  # ORM
